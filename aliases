@@ -25,3 +25,15 @@ alias grokyh="grok --always-approve --effort=high"
 alias grokyx="grok --always-approve --effort=xhigh"
 
 alias agenty="agent --always-approve"
+
+alias agyy="agy --dangerously-skip-permissions"
+alias agyyl="agy --dangerously-skip-permissions --effort=low"
+alias agyymed="agy --dangerously-skip-permissions --effort=medium"
+alias agyyh="agy --dangerously-skip-permissions --effort=high"
+
+alias musey="muse --yolo"
+alias museyl="muse --yolo --reasoning-effort=low"
+alias museymed="muse --yolo --reasoning-effort=medium"
+alias museyh="muse --yolo --reasoning-effort=high"
+alias museyx="muse --yolo --reasoning-effort=xhigh"
+alias museyu="muse --yolo --reasoning-effort=ultra"
