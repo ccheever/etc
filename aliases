@@ -6,12 +6,12 @@ alias codexyx="codex --dangerously-bypass-approvals-and-sandbox --enable goals -
 alias codexym="codex --dangerously-bypass-approvals-and-sandbox --enable goals -c 'model_reasoning_effort=\"max\"'"
 alias codexyu="codex --dangerously-bypass-approvals-and-sandbox --enable goals -c 'model_reasoning_effort=\"ultra\"'"
 
-alias claudey="claude --dangerously-skip-permissions"
-alias claudeyl="claude --dangerously-skip-permissions --effort=low"
-alias claudeymed="claude --dangerously-skip-permissions --effort=medium"
-alias claudeyh="claude --dangerously-skip-permissions --effort=high"
-alias claudeyx="claude --dangerously-skip-permissions --effort=xhigh"
-alias claudeym="claude --dangerously-skip-permissions --effort=max"
+alias claudey="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions"
+alias claudeyl="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions --effort=low"
+alias claudeymed="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions --effort=medium"
+alias claudeyh="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions --effort=high"
+alias claudeyx="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions --effort=xhigh"
+alias claudeym="CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS=1 claude --dangerously-skip-permissions --effort=max"
 
 alias kimiy="kimi --yolo"
 alias kimiyl="KIMI_MODEL_THINKING_EFFORT=low kimi --yolo"
